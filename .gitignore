@@ -7,12 +7,16 @@ app.db
 *.sqlite
 *.db
 
-
 # Node
 node_modules/
 dist/
 .vite/
 
-
 # OS
 .DS_Store
+
+# Logs
+*.log
+
+# IDE
+.vscode/

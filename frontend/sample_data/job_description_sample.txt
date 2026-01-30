@@ -1,0 +1,4 @@
+We are hiring a Software Engineer with 3+ years of experience.
+Requirements: Python, FastAPI, REST, SQL, PostgreSQL, Redis, Docker, Kubernetes, AWS.
+Nice to have: React, TypeScript, CI/CD, unit testing with Pytest.
+Bachelor's degree or higher.
